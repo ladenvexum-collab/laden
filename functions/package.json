@@ -1,0 +1,23 @@
+{
+  "name": "raden-line-webhook-proxy",
+  "version": "1.0.0",
+  "description": "LINE Webhook Proxy for Google Apps Script (302 redirect workaround)",
+  "main": "index.js",
+  "scripts": {
+    "start": "functions-framework --target=lineWebhook --port=8080",
+    "deploy": "gcloud functions deploy lineWebhook --runtime nodejs20 --trigger-http --allow-unauthenticated --region=asia-northeast1 --entry-point=lineWebhook",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["line", "webhook", "gas", "proxy"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^4.0.0",
+    "axios": "^1.13.2",
+    "crypto-js": "^4.2.0"
+  }
+}

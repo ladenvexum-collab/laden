@@ -1,0 +1,31 @@
+# 機密情報
+CONFIG.md
+.env
+.env.local
+
+# GAS クレデンシャル
+.clasp.json
+.claspignore
+
+# ログファイル
+*.log
+logs/
+
+# エディタ設定
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 一時ファイル
+*.tmp
+*.bak
+*.cache
+
+nul

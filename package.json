@@ -1,0 +1,26 @@
+{
+  "name": "raden-line-bot",
+  "version": "1.0.0",
+  "description": "LINE Shift Registration Bot - Webhook Proxy for GAS",
+  "main": "api/webhook.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "line",
+    "bot",
+    "webhook",
+    "vercel",
+    "gas"
+  ],
+  "author": "",
+  "license": "ISC"
+}

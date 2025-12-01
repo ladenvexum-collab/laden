@@ -1,0 +1,8 @@
+node_modules
+functions
+.env
+.env.*
+*.log
+.DS_Store
+gas-project
+test-webhook.sh
